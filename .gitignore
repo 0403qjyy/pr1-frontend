@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# Sensitive files
+.env
+*.ps1
+check-repo.ps1
+git-push.ps1
+clean-push.ps1
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
